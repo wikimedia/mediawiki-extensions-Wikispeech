@@ -357,11 +357,30 @@ class SpeechoidConnector {
 		string $language
 	): ?string {
 		$language = strtolower( $language );
-		$lexicons = $this->requestTextProcessors();
+		$textProcessors = $this->requestTextProcessors();
 		$matches = [];
-		foreach ( $lexicons as $lexicon ) {
-			$lexiconLang = strtolower( $lexicon['lang'] );
-			if ( $lexiconLang == $language ) {
+		foreach ( $textProcessors as $textProcessor ) {
+			$lexicon = null;
+			$textProcessorLanguage = strtolower( $textProcessor['lang'] );
+			foreach ( $textProcessor['components'] as $component ) {
+				if (
+					array_key_exists( 'call', $component ) &&
+					$component['call'] === 'lexLookup'
+				) {
+					$lexicon = $component['lexicon'];
+					break;
+				}
+			}
+			if ( $lexicon == null ) {
+				continue;
+			}
+
+			if ( in_array( $lexicon, $matches ) ) {
+				// Don't add the same lexicon more than once.
+				continue;
+			}
+
+			if ( $textProcessorLanguage == $language ) {
 				$matches[] = $lexicon;
 			}
 		}
@@ -374,15 +393,9 @@ class SpeechoidConnector {
 				FormatJson::encode( $matches, true )
 			);
 		}
-		foreach ( $matches[0]['components'] as $component ) {
-			if (
-				array_key_exists( 'call', $component ) &&
-				$component['call'] === 'lexLookup'
-			) {
-				return $component['lexicon'];
-			}
-		}
-		return null;
+
+		// We know from the checks above that there is exactly one match.
+		return $matches[0];
 	}
 
 	/**

@@ -166,4 +166,46 @@ class SpeechoidConnectorTest extends MediaWikiIntegrationTestCase {
 		$this->assertNull( $connectorMock->findLexiconByLanguage( 'fr' ) );
 	}
 
+	public function testFindLexiconByLanguage_multipleProcessorsWithTheSameLexicon_givesLexicon() {
+		$textProcessorsJson = '[
+  {
+    "components": [
+      {
+        "call": "lexLookup",
+        "lexicon": "sv_se:sv-se"
+      }
+    ],
+    "lang": "sv",
+    "name": "sv_1"
+  },
+  {
+    "components": [
+      {
+        "call": "lexLookup",
+        "lexicon": "sv_se:sv-se"
+      }
+    ],
+    "lang": "sv",
+    "name": "sv_2"
+  }
+]';
+		$deserializedTextProcessors = FormatJson::parse(
+			$textProcessorsJson,
+			FormatJson::FORCE_ASSOC
+		)->getValue();
+
+		$connectorMock = $this->createPartialMock(
+			SpeechoidConnector::class,
+			[ 'requestTextProcessors' ]
+		);
+		$connectorMock
+			->expects( $this->once() )
+			->method( 'requestTextProcessors' )
+			->willReturn( $deserializedTextProcessors );
+
+		$this->assertSame(
+			'sv_se:sv-se',
+			$connectorMock->findLexiconByLanguage( 'sv' )
+		);
+	}
 }

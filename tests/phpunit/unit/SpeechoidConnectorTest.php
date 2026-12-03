@@ -212,6 +212,44 @@ class SpeechoidConnectorTest extends MediaWikiUnitTestCase {
 		$this->assertFalse( $status->isOK() );
 	}
 
+	/**
+	 * @dataProvider provideDeleteLexiconEntryResponses
+	 * @param string|null $response
+	 * @param bool $expectedOk
+	 */
+	public function testDeleteLexiconEntry_edgeResponses(
+		?string $response,
+		bool $expectedOk
+	) {
+		$this->config->set( 'WikispeechSpeechoidUrl', 'speechoid.url' );
+		$this->requestFactory
+			->method( 'get' )
+			->with( 'speechoid.url/lexserver/lexicon/delete_entry/lexiconName/0' )
+			->willReturn( $response );
+		$status = $this->speechoidConnector->deleteLexiconEntry(
+			'lexiconName',
+			0
+		);
+		$this->assertSame( $expectedOk, $status->isOK() );
+	}
+
+	public static function provideDeleteLexiconEntryResponses() {
+		return [
+			'prefixed response does not match start anchor' => [
+				"error: deleted entry id 'identity' from lexicon 'lexiconName'",
+				false,
+			],
+			'multiline entry id matches' => [
+				"deleted entry id '1\n2' from lexicon 'lexiconName'",
+				true,
+			],
+			'null response fails cleanly' => [
+				null,
+				false,
+			],
+		];
+	}
+
 	public function testIsQueueOverloaded() {
 		$this->config->set( 'WikispeechSpeechoidHaproxyFrontendPxName', 'frontend_1' );
 		$this->config->set( 'WikispeechSpeechoidHaproxyFrontendSvName', 'FRONTEND' );

@@ -505,13 +505,16 @@ class SpeechoidConnector {
 		// If successful, returns something like:
 		// deleted entry id '11' from lexicon 'sv'
 		// where the lexicon is the second part of the lexicon name:lang.
-		if ( mb_ereg_match(
-			"deleted entry id '(.+)' from lexicon '(.+)'",
-			$responseString
-		) ) {
+		if (
+			$responseString !== null &&
+			preg_match(
+				"/\Adeleted entry id '(.+)' from lexicon '(.+)'/us",
+				$responseString
+			)
+		) {
 			return Status::newGood( $responseString );
 		}
-		return Status::newFatal( $responseString );
+		return Status::newFatal( $responseString ?? '' );
 	}
 
 	/**

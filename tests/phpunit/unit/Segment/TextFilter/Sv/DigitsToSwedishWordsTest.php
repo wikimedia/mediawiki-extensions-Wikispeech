@@ -51,7 +51,7 @@ class DigitsToSwedishWordsTest extends MediaWikiUnitTestCase {
 	}
 
 	// phpcs:disable
-	public function provide_testIntToWord(): array {
+	public static function provide_testIntToWord(): array {
 		return [
 			'0' => [ 0, 'noll' ],
 			'1' => [ 1, 'ett' ],

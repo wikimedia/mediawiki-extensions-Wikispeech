@@ -3,11 +3,13 @@
 		"authors": [
 			"FarsiNevis",
 			"Jeeputer",
-			"Mohammad ebz"
+			"Mohammad ebz",
+			"LProfo"
 		]
 	},
 	"prefs-wikispeech-voice": "صدا",
 	"wikispeech-notice-prefs-apply-on-next-page-load": "هرگاه یک صفحه بارگیری شود تغییر در ترجیحات اعمال خواهد شد. برای گوش‌دادن به صفحهٔ کنونی با ترجیحات جدید، پس از ذخیره صفحه را تازه‌سازی کنید.",
+	"wikispeech-retry": "تلاش دوباره",
 	"wikispeech-item-id": "شناسه",
 	"wikispeech-preview": "پیش‌نمایش",
 	"wikispeech-preferred": "ترجیحی",

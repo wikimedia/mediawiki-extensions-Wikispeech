@@ -1,11 +1,43 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"wikispeech-desc": "ہک متن توں تقریر اوزار جیہڑا Wikimedia منصوبیاں کوں انہاں لوکاں کیتے زائد قابل رسائی بݨیندا ہے جنہاں کوں وکھریاں وجوہات دی وجہ توں پڑھݨ وچ اوکھائی تھیندی ہے۔",
+	"prefs-wikispeech-voice": "آواز",
+	"prefs-wikispeech-speech-rate": "ٻولݨ دی رفتار",
+	"prefs-wikispeech-speech-rate-percent": "ٻولݨ دی رفتار (فیصد وچ)",
+	"prefs-wikispeech-enable": "وکی اسپیچ چالو کرو",
+	"prefs-wikispeech-show-player": "ہمیشاں چلاوݨ آلا وکھاوو",
+	"wikispeech-notice-prefs-apply-on-next-page-load": "ترجیحات وچ تبدیلیاں اڳلی واری ورقہ لوڈ تھیوݨ تے لاگو تھیسن۔ نویں ترجیحات نال موجود ورقہ سݨݨ کیتے، بچاوݨ دے بعد ورقہ ٻیا لوڈ کرو۔",
+	"right-wikispeech-listen": "صفحہ سݨو",
+	"right-wikispeech-read-lexicon": "وکی اسپیچ دی لغت پڑھو",
+	"right-wikispeech-edit-lexicon": "وکی اسپیچ دی لغت دی ترمیم کرو",
+	"action-wikispeech-listen": "صفحہ سنو",
+	"action-wikispeech-read-lexicon": "Wikispeech دی لغت پڑھو",
+	"action-wikispeech-edit-lexicon": "Wikispeech دی لغت سودھو",
+	"wikispeech-listen": "سݨو",
+	"wikispeech-dont-listen": "نہ سݨو",
+	"wikispeech-error-loading-audio-title": "آڈیو لوڈ کائنی تھی سڳی",
+	"wikispeech-error-loading-audio-message": "ایہ خراب انٹرنیٹ کنکشن یا سرور تے غلطی دی وجہ توں تھی سڳدا ہے۔ کیا تساں ٻیا کوشش کرݨا یا چلاوݨ روکݨا چاہندے ہو؟",
+	"wikispeech-error-generate-preview-title": "جھلک کائنی بݨ سڳی",
+	"wikispeech-retry": "ٻیا کوشش کرو",
+	"wikispeech-stop": "روکو",
+	"editlexicon": "لغت وچ تبدیلی کرو",
 	"wikispeech-language": "زبان",
+	"wikispeech-word": "لفظ",
+	"wikispeech-transcription": "نقل",
+	"wikispeech-item-id": "شناخت",
+	"wikispeech-preview": "جھلک",
 	"wikispeech-preferred": "ترجیحی",
 	"wikispeech-lexicon-next": "اڳلا",
-	"wikispeech-lexicon-save": "بچاؤ"
+	"wikispeech-lexicon-save": "بچاؤ",
+	"wikispeech-lexicon-add-entry-success": "لغت وچ اندراج شامل تھیا۔",
+	"wikispeech-lexicon-new": "نواں",
+	"wikispeech-lexicon-edit-entry-success": "اندراج وچ ترمیم تھئی۔",
+	"wikispeech-lexicon-copyrightnote": "تبدیلیاں بچا تے، تساں اپݨی شراکت کوں [https://creativecommons.org/publicdomain/zero/1.0/ CC0] دے تحت جاری کرݨ تے راضی ہو۔",
+	"group-wikispeech-edit-lexicon": "وکی سپیچ لغت دے مدیر",
+	"group-wikispeech-edit-lexicon-member": "{{GENDER:$1|وکی سپیچ لغت دا مدیر}}"
 }

@@ -1,6 +1,38 @@
 {
 	"@metadata": {
-		"authors": []
+		"authors": [
+			"Tauqeerkhansurani"
+		]
 	},
-	"apihelp-wikispeech-listen-param-lang": "زبان دا کوڈ۔"
+	"apihelp-wikispeech-segment-summary": "صفحے دے HTML مواد کوں حصیاں وچ وکھ کرو۔",
+	"apihelp-wikispeech-segment-param-page": "حصے کرݨ آلے صفحے دا عنوان۔",
+	"apihelp-wikispeech-segment-param-removetags": "صفائی دوران مکمل ہٹائے ونڄݨ آلے HTML ٹیگ، ایں شکل دے JSON شے دے طور تے:\n<pre>{\n\t\"tag1\": true,\n\t\"tag2\": \"css-class\",\n\t\"tag3\": [\"css-class-1\", \"css-class-2\"]\n}</pre>\nجتھاں <code>tag1</code> ہمیشہ ہٹایا ویندے، <code>tag2</code> صرف تݙاں ہٹایا ویندے جݙاں ایندے وچ CSS کلاس <code>css-class</code> وی ہووے تے <code>tag3</code> صرف تݙاں ہٹایا ویندے جݙاں ایندے وچ CSS کلاس <code>css-class-1</code> یا <code>css-class-2</code> وی ہووے۔ خیال رکھو جو wikispeech-listen حصے کرݨ کیتے طے شدہ ترتیب ورتیندے تے ایں پیرامیٹر دی خاص ترتیب نال بݨے حصیاں نال میل کائنی کھا سڳدا۔",
+	"apihelp-wikispeech-segment-param-segmentbreakingtags": "حصے تروڑݨ آلے HTML ٹیگ۔ خیال رکھو جو wikispeech-listen حصے کرݨ کیتے طے شدہ ترتیب ورتیندے تے ایں پیرامیٹر دی خاص ترتیب نال بݨے حصیاں نال میل کائنی کھا سڳدا۔",
+	"apihelp-wikispeech-segment-param-part-of-content": "کجھ حصیاں کیتے اضافی مواد رلاؤ۔",
+	"apihelp-wikispeech-segment-param-consumer-url": "صارف وکی دے سکرپٹ رستے دا URL۔",
+	"apihelp-wikispeech-segment-example-1": "ترتیب دیاں طے شدہ قدراں ورت تے مکھ صفحہ حصے کرو۔",
+	"apihelp-wikispeech-segment-example-2": "مرضی پیرامیٹر ورت تے حصے کرو۔ ٹیگ <code>sup</code> ہٹایا ویندے تے <code>div</code> وی جݙاں ایندے وچ کلاس <code>toc</code> ہووے۔ ٹیگ <code>h1</code> تے <code>h2</code> حصے تروڑیندن۔",
+	"apihelp-wikispeech-segment-example-3": "ٻئی وکی تے مکھ صفحہ حصے کرو۔",
+	"apierror-wikispeech-segment-removetagsinvalidjson": "<var>removetags</var> درست JSON متن کائنی۔",
+	"apierror-wikispeech-segment-removetagsinvalid": "<var>removetags</var> درست شکل دا کائنی۔ ایہ ایسی شے ہووݨی چاہیدی ہے جیندیاں قدراں بولین، متن یا متن دیاں صفاں ہووݨ۔ کُئی ٹیگ نہ ہٹاوݨ کیتے، <var>removetags</var> کوں خالی شے، <code>{}</code> لاؤ۔",
+	"apihelp-wikispeech-listen-summary": "آواز بݨاؤ۔",
+	"apihelp-wikispeech-listen-param-lang": "زبان دا کوڈ۔",
+	"apihelp-wikispeech-listen-param-revision": "صفحہ سودھ جتھاں حصہ ملیا۔",
+	"apihelp-wikispeech-listen-param-segment": "بݨاوݨ آلے حصے دا ہیش۔",
+	"apihelp-wikispeech-listen-param-text": "بݨاوݨ آلا متن۔",
+	"apihelp-wikispeech-listen-param-ipa": "بݨاوݨ آلا IPA متن۔",
+	"apihelp-wikispeech-listen-param-voice": "ورتݨ آلی آواز۔ جے نہ ݙتی ڳئی تاں زبان کیتے طے شدہ آواز ورتی ویسی۔",
+	"apihelp-wikispeech-listen-param-consumer-url": "صارف وکی دے سکرپٹ رستے دا URL۔",
+	"apihelp-wikispeech-listen-param-skip-journal-metrics": "طے شدہ false ہے۔ جے true ہووے، تاں گمنام ڈیٹا جرنل پیمائش لاگ وچ ذخیرہ کائنی تھیسی۔ خاص طور تے پہلے پیش کرݨ ویلے ورتیندے تاں جو اعداد و شمار وچ روبوٹ درخواستاں نہ رلن۔",
+	"apierror-wikispeech-listen-deleted-revision": "مٹائیاں سودھاں سݨیاں کائنی ونڄ سڳدیاں۔",
+	"apierror-wikispeech-listen-notallowed": "تُہاکوں ایہ API کارروائی سݙݨ دے حق کائنی۔",
+	"apierror-wikispeech-listen-invalid-language": "<code>$1</code> درست زبان کائنی۔ ایہناں وچوں ہک ہووݨی چاہیدی ہے: $2۔",
+	"apierror-wikispeech-listen-invalid-voice": "<code>$1</code> درست آواز کائنی۔ ایہناں وچوں ہک ہووݨی چاہیدی ہے: $2۔",
+	"apierror-wikispeech-listen-failed-getting-page-from-consumer": "صارف توں URL $2 تے سودھ id '$1' آلا صفحہ گھنݨ وچ ناکامی۔",
+	"apierror-wikispeech-consumer-not-allowed": "دور دراز وکیاں توں درخواستاں دی اجازت کائنی۔",
+	"apihelp-wikispeech-listen-example-1": "انگریزی وچ جملہ بݨاؤ۔",
+	"apihelp-wikispeech-listen-example-2": "غیر طے شدہ آواز ورتو۔",
+	"apihelp-wikispeech-listen-example-3": "سودھ توں حصہ منگو۔ جے موجود ہووے تاں کیش بݨاوٹ ورتی ویسی۔",
+	"apihelp-wikispeech-listen-example-4": "ٻئی وکی توں جملہ بݨاؤ۔",
+	"apierror-wikispeech-listen-invalid-input-too-long": "ان پٹ متن $1 اکھراں توں ودھ کائنی ہووݨا چاہیدا، پر ایندے وچ $2 اکھر ہِن۔"
 }
